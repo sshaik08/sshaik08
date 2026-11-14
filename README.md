@@ -26,6 +26,6 @@ I'm Shazia, a Computer Science and Engineering student in Kentucky, USA.
 - CLI: Windows, Mac, Linux
 
 ## About Me
-- 📷 I'm an avid photographer
-- 📖 I absolutely love reading, particularly mystery books
+- 📷 I'm a self-taught photographer
+- 📖 I love reading, particularly mystery books
 - 🎨 I enjoy turning ideas into eye-catching visuals through graphic design
