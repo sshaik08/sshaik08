@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm Shazia, a Computer Science and Engineering student in Kentucky, USA.
+I'm Shazia, a Computer Science and Engineering student in Louisville, Kentucky.
 
 ## Tools & Tech
 
